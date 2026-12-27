@@ -1,6 +1,6 @@
 # Password Strength Checker
 
-**30 Days of GitHub Projects: Day 01.** An offline Python command-line tool that scores password quality and explains how to improve it.
+** Day 01.** An offline Python command-line tool that scores password quality and explains how to improve it.
 
 ## Problem statement
 Simple "one capital, one number, one symbol" rules accept predictable passwords such as `Summer2024!`. Users need feedback that also considers length, common passwords and patterns.
